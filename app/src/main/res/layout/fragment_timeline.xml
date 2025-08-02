@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".ui.timeline.TimelineFragment">
+
+    <RelativeLayout
+        android:id="@+id/dateViewLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="10dp"
+        android:elevation="4dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/dateSelector"
+            style="@style/TextAppearance.AppCompat.Headline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:clickable="true"
+            android:layout_marginHorizontal="10dp"
+            android:layout_centerVertical="true"
+            android:text="Select Date: " />
+
+
+<!--        <com.google.android.material.button.MaterialButton-->
+<!--            android:id="@+id/dateSelectBtn"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Search"-->
+<!--            android:layout_centerVertical="true"-->
+<!--            android:layout_marginHorizontal="10dp"-->
+<!--            app:icon="@drawable/baseline_timeline_24"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            style="@style/Widget.Material3.Button.OutlinedButton"-->
+<!--            />-->
+
+    </RelativeLayout>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/dateViewLayout" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/sessionListView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:listitem="@layout/list_item"
+        android:clickable="true"
+        android:paddingHorizontal="10dp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_below="@+id/divider"
+        />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/noRecordText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No records"
+        style="@style/TextAppearance.AppCompat.Display1"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"/>
+
+
+</RelativeLayout>

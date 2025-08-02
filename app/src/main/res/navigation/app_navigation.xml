@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/app_navigation"
+    app:startDestination="@id/timeline_navigation">
+
+
+    <navigation
+        android:id="@+id/scanner_navigation"
+        app:startDestination="@id/qr_scan_fragment"
+        >
+
+        <fragment
+            android:id="@+id/qr_scan_fragment"
+            android:label="QR_Scan"
+            android:name="com.example.studentengagement.ui.QRScanFragment"
+            tools:layout="@layout/fragment_q_r_scan"
+            >
+
+            <action
+                android:id="@+id/action_qr_scan_fragment_to_session_fragment"
+                app:destination="@id/session_fragment"
+                >
+                <argument
+                    android:name="qrData"
+                    app:argType="string"
+                    android:defaultValue=" "/>
+            </action>
+        </fragment>
+
+        <fragment
+            android:id="@+id/session_fragment"
+            android:label="session"
+            android:name="com.example.studentengagement.ui.CreateSessionFragment"
+            tools:layout="@layout/fragment_create_session"
+            >
+
+            <argument
+                android:name="qrData"
+                app:argType="string"
+                android:defaultValue=" "/>
+
+            <action
+                android:id="@+id/action_session_fragment_to_timeline_fragment"
+                app:destination="@id/timeline_navigation" />
+            <action
+                android:id="@+id/action_session_fragment_to_qr_scan_fragment"
+                app:destination="@id/qr_scan_fragment" />
+        </fragment>
+
+    </navigation>
+
+    <navigation android:id="@+id/timeline_navigation"
+        app:startDestination="@id/timeline_fragment">
+        <fragment
+            android:id="@+id/timeline_fragment"
+            android:name="com.example.studentengagement.ui.timeline.TimelineFragment"
+            android:label="QR_Scan"
+            tools:layout="@layout/fragment_timeline" />
+    </navigation>
+
+
+</navigation>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">StudentEngagement</string>
+    <string name="camera_permission_title">Camera Permission Required</string>
+    <string name="camera_permission_msg">In-order to scan the QR Code camera permission must be allowed.</string>
+    <string name="allow">Allow</string>
+    <string name="scan_code">Scan QR Code</string>
+    <string name="deny">Deny</string>
+    <string name="terminate_app">Terminate App</string>
+    <string name="please_allow_permission">Please Allow Permission</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Blank Fragment</string>
+    <string name="allow_camera_permission">Allow Camera Permission</string>
+    <string name="timeline">Timeline</string>
+    <string name="scanner">Scanner</string>
+    <string name="session">Session</string>
+    <string name="register_session">Register Session</string>
+</resources>

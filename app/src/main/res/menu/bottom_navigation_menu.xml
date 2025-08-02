@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/timeline_navigation"
+        android:title="@string/timeline"
+        android:icon="@drawable/baseline_timeline_24"
+        android:checked="false"
+        />
+
+    <item
+        android:id="@+id/scanner_navigation"
+        android:title="@string/scanner"
+        android:icon="@drawable/baseline_qr_code_scanner_24"
+        android:checked="false"
+        />
+</menu>
